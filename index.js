@@ -4,7 +4,7 @@ const dotenv = require("dotenv")
 const mongoose = require("mongoose")
 async function connectdb(){
    try{
-   await  mongoose.connect("mongodb+srv://sivasai:sai123@cluster0.wrjug5y.mongodb.net/sai");
+   await  mongoose.connect("");
    console.log("connected")
    }
    catch(e){
@@ -75,4 +75,5 @@ app.post('/loginSubmit',(req,res)=>{
 })
 app.listen(port,()=>{
     console.log(`http://localhost:${port}`)
+
 })
